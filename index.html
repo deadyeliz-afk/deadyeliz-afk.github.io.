@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Año Nuevo Ani</title>
+
+    <!-- Fuentes bonitas -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #b11226;
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+            color: white;
+        }
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 70px;
+            margin-top: 50px;
+        }
+
+        .codigo-texto {
+            font-size: 22px;
+            margin-top: 40px;
+        }
+
+        .inputs {
+            margin-top: 15px;
+        }
+
+        .inputs input {
+            width: 45px;
+            height: 55px;
+            font-size: 26px;
+            text-align: center;
+            margin: 5px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        #resultado {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #ffdcdc;
+        }
+
+        #secreto {
+            display: none;
+            max-width: 800px;
+            margin: 40px auto;
+            font-size: 20px;
+            line-height: 1.8;
+            font-family: 'Great Vibes', cursive;
+        }
+
+        /* Imágenes en esquinas */
+        .corner {
+            position: fixed;
+            width: 120px;
+        }
+
+        .top-left { top: 10px; left: 10px; }
+        .top-right { top: 10px; right: 10px; }
+        .bottom-left { bottom: 10px; left: 10px; }
+        .bottom-right { bottom: 10px; right: 10px; }
+
+        /* Imágenes finales */
+        .imagenes-finales {
+            margin: 40px 0;
+        }
+
+        .imagenes-finales img {
+            width: 180px;
+            margin: 10px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Imágenes esquinas -->
+    <img src="Pictures/Snoopy.jpg" class="corner top-left">
+    <img src="Pictures/Stitch.jpg" class="corner top-right">
+    <img src="Pictures/Chimuelo.png" class="corner bottom-left">
+    <img src="Pictures/Tulipanes.png" class="corner bottom-right">
+
+    <h1>Feliz Año nuevo Ani</h1>
+
+    <div class="codigo-texto">Insertar código</div>
+
+    <div class="inputs">
+        <input type="text" maxlength="1" id="c1">
+        <input type="text" maxlength="1" id="c2">
+        <input type="text" maxlength="1" id="c3">
+        <input type="text" maxlength="1" id="c4">
+        <input type="text" maxlength="1" id="c5">
+    </div>
+
+    <button onclick="verificarCodigo()">Verificar</button>
+
+    <div id="resultado"></div>
+
+    <div id="secreto">
+        ¡Código correcto!...<br><br>
+        Hola Ani, si estás viendo esto quiero que sepas que te felicito mucho.
+        Quería que sepas lo importante que fuiste para mí este año y pues,
+        aunque no terminó de la mejor manera, igualmente quería hacerlo para
+        que sepas lo mucho que significaste para mí,
+        sinceramente se que esto debe ser inesperado o un poco raro
+        pero no importa, por que me arme de valor
+        para que puedas ver esto, quiero que te sirva para recordar 
+        QUE NO FUE TAN MALO la pasamos bien entre risas y pues recuerda
+        que siempre hay gente que te quiere
+        aveces siento que lo que hago aveces no tiene sentido
+        pero eso que importa si asi puedo sacarte una sonrisa
+        ASI QUE FELIZ AÑOOO.<br><br>
+        Te quiero mucho espero que cumplas muchas de tus metas.<br><br>
+        Con cariño,<br>
+        Gabo 
+    </div>
+
+    <!-- Imágenes finales -->
+    <div class="imagenes-finales">
+        <img src="Pictures/Tarde.jpg">
+        <img src="Pictures/Bugambilia.webp">
+    </div>
+
+    <script>
+        function verificarCodigo() {
+            const codigo =
+                c1.value + c2.value + c3.value + c4.value + c5.value;
+
+            if (codigo === "14643") {
+                document.getElementById("secreto").style.display = "block";
+                document.getElementById("resultado").textContent = "";
+            } else {
+                document.getElementById("secreto").style.display = "none";
+                document.getElementById("resultado").textContent = "Código incorrecto";
+            }
+        }
+    </script>
+
+</body>
+</html>
